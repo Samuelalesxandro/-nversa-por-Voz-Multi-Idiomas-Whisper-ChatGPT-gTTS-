@@ -1,0 +1,16 @@
+
+# 🎙️ Conversa por Voz Multi-Idiomas (Whisper + ChatGPT + gTTS)
+
+Projeto desenvolvido para criar uma solução de conversa por voz que:
+1) Transcreve áudio usando Whisper (Speech-to-Text)
+2) Gera resposta com ChatGPT
+3) Converte a resposta em áudio com Google Text-to-Speech (gTTS)
+
+## 🔁 Pipeline
+Áudio → (Whisper) Texto → (ChatGPT) Resposta → (gTTS) Áudio
+
+## ✅ Requisitos
+- Python 3.9+
+- Uma chave de API da OpenAI
+
+
